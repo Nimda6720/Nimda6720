@@ -6,6 +6,7 @@
 
 [![Frameprint](https://img.shields.io/badge/🎬%20Frameprint-E50914?style=for-the-badge)](https://nimda6720.github.io/frameprint/)
 [![Kassara](https://img.shields.io/badge/💳%20Kassara-0EA5E9?style=for-the-badge)](https://kassara.org)
+[![FirstReach](https://img.shields.io/badge/🛰️_FIRSTREACH-003399?style=for-the-badge)](https://github.com/KUSTIKs/cassini-2026)
 [![Campus Connect](https://img.shields.io/badge/🚀%20Campus%20Connect-1db954?style=for-the-badge)](https://campus-connect-frontend-delta.vercel.app)
 [![Semester Survivor](https://img.shields.io/badge/🎮%20Play%20Survivor-4CAF50?style=for-the-badge)](https://nimda6720.github.io/Semester_Survivor_Simulator/)
 
@@ -34,6 +35,15 @@
 **Live Website:** [kassara.org](https://kassara.org) · **Demo Shop:** [demo.kassara.org](https://demo.kassara.org) · **Repository:** [GitHub](https://github.com/SaltyBlackDog300/HIJASI)
 
 <br>
+
+### 🛰️ [FirstReach](https://github.com/KUSTIKs/cassini-2026)
+
+> A flood early-warning tool for Czech mayors, built at the CASSINI Hackathon 2026 in Prague (Challenge #2: Space-enabled crisis response). It finds residents on home ventilators and oxygen who will lose power in a flood, ranks them by how many hours of battery they have left, and sends firefighter crews along routes that avoid flooded roads. It uses Copernicus EFAS forecasts and satellite flood maps, and includes a replay of the September 2024 Krnov flood.
+
+**Stack:** Next.js · React · TypeScript · Hono · PostgreSQL · Drizzle ORM · MapLibre GL · Turf.js · Valhalla (OSM routing) · Copernicus EFAS · Docker
+
+<br>
+
 
 ### 🎓 [Campus Connect](https://github.com/Nimda6720/campus-connect-frontend)
 > A full-stack student meetup platform for RUET — find study groups, gaming squads & campus events.
